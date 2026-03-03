@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Product Management</h1>
+
+  <div class="top-bar">
+    <input type="text" id="searchInput" placeholder="Search product..." />
+    <button onclick="showForm()">Add Product</button>
+  </div>
+
+  <!-- Product Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Stock</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="productTable"></tbody>
+  </table>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button onclick="prevPage()">Prev</button>
+    <span id="pageNumber">1</span>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <!-- Add/Edit Form -->
+  <div class="form-container" id="formContainer">
+    <h2 id="formTitle">Add Product</h2>
+
+    <input type="text" id="name" placeholder="Product Name">
+    <input type="number" id="price" placeholder="Price">
+    <input type="number" id="stock" placeholder="Stock">
+
+    <button onclick="saveProduct()">Save</button>
+    <button onclick="closeForm()" class="cancel">Cancel</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
